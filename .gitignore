@@ -1,0 +1,19 @@
+# Create .gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+*.log
+.DS_Store
+.streamlit/secrets.toml  
+
+
